@@ -1,3 +1,5 @@
+https://code.visualstudio.com/docs/python/tutorial-django
+
 Requirements:
 python has been installed. 
 
